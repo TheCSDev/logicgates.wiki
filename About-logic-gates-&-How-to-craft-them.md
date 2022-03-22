@@ -31,7 +31,7 @@ The not gate has only one input and one output. The output is always opposite to
 <img src="https://user-images.githubusercontent.com/66475965/159330499-2e2dd468-a3d4-48fa-9180-362ffc97f7f6.png" width="70%" height="70%"/>
 
 # Exclusive not or gate
-The exclusive not or gate outputs redstone signal opposite to the not or gate.  
+
 <img src="https://user-images.githubusercontent.com/66475965/159330569-4d504da7-c4f2-4d17-ba02-caed0fb3a705.png" width="70%" height="70%"/>
 
 # Set-Reset latch
