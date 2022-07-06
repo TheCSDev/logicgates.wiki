@@ -41,3 +41,8 @@ The set-reset latch has two inputs and one output. One input is used for "set", 
 # Data latch
 The data latch also has two inputs and one output. One input is used for "data" (aka 0 or 1), while the other is used for "store". When the "store" input recieves redstone signal, the output will turn itself to whatever the "data" input is, and it remain that way.  
 <img src="https://user-images.githubusercontent.com/66475965/159330704-678fc269-d838-4306-a927-62e3c8c394c2.png" width="70%" height="70%"/>
+
+# Logic gate clock
+A [clock generator](https://en.wikipedia.org/wiki/Clock_generator) is a component that emits [clock signals](https://en.wikipedia.org/wiki/Clock_signal) at a given frequency. This redstone component will constantly emit a short redstone signal at a given frequency, so long as the clock is powered.<br/>
+![Sprite-0001](https://user-images.githubusercontent.com/66475965/177542885-1fec25d6-25c5-4788-81bc-d380c5b837e2.png)<br/>
+*This is a temporary placeholder image for now, until I get a better one.*
