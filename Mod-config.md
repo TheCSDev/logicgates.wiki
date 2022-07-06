@@ -16,4 +16,7 @@ ENABLE_LOGIC_GATE_XNOR=true
 
 ENABLE_LATCH_SETRESET=true
 ENABLE_LATCH_DATA=true
+
+# Properties for v1.1.1 and up
+ENABLE_CLOCK=true
 ```
